@@ -1,19 +1,43 @@
 import React from "react";
 import { 
-  FaHtml5, FaCss3, FaJs, FaReact, FaNodeJs, FaGitAlt, FaDatabase 
+  FaHtml5, FaCss3, FaJs, FaReact, FaNodeJs, FaGitAlt, FaDatabase, FaChartLine, FaTasks
 } from "react-icons/fa";
 import { 
-  SiTailwindcss, SiExpress, SiMongodb, SiGreensock, SiCplusplus 
+  SiTailwindcss, SiExpress, SiMongodb, SiGreensock, SiCplusplus, 
+  SiNextdotjs, SiTypescript, SiRedis, SiMongoose, SiAmazons3, 
+  SiVercel, SiGooglegemini, SiZod, SiRazorpay, SiClerk, SiJsonwebtokens,
+  SiTrpc, SiWebrtc, SiTurborepo, SiPostgresql
 } from "react-icons/si";
+import { RiBearSmileFill } from "react-icons/ri";
+import { TbSql } from "react-icons/tb";
 
 function Skills() {
   const skillsData = [
     { title: "React", icon: <FaReact className="text-[#61DAFB]" />, level: "Advanced" },
+    { title: "Next.js", icon: <SiNextdotjs className="text-white" />, level: "Advanced" },
+    { title: "TypeScript", icon: <SiTypescript className="text-[#3178C6]" />, level: "Advanced" },
     { title: "JavaScript", icon: <FaJs className="text-[#F7DF1E]" />, level: "Advanced" },
+    { title: "Zustand", icon: <RiBearSmileFill className="text-[#F0B85E]" />, level: "Intermediate" },
     { title: "Node.js", icon: <FaNodeJs className="text-[#339933]" />, level: "Intermediate" },
     { title: "MongoDB", icon: <SiMongodb className="text-[#47A248]" />, level: "Intermediate" },
+    { title: "Mongoose", icon: <SiMongoose className="text-[#880000]" />, level: "Intermediate" },
     { title: "Tailwind CSS", icon: <SiTailwindcss className="text-[#06B6D4]" />, level: "Advanced" },
     { title: "GSAP", icon: <SiGreensock className="text-[#88CE02]" />, level: "Advanced" },
+    { title: "Recharts", icon: <FaChartLine className="text-[#22D3EE]" />, level: "Intermediate" },
+    { title: "Redis", icon: <SiRedis className="text-[#DC382D]" />, level: "Intermediate" },
+    { title: "BullMQ", icon: <FaTasks className="text-[#F4C030]" />, level: "Intermediate" },
+    { title: "AWS S3", icon: <SiAmazons3 className="text-[#569A31]" />, level: "Intermediate" },
+    { title: "Vercel Blob", icon: <SiVercel className="text-white" />, level: "Intermediate" },
+    { title: "Gemini API", icon: <SiGooglegemini className="text-[#8E75B2]" />, level: "Intermediate" },
+    { title: "Zod", icon: <SiZod className="text-[#3E67B1]" />, level: "Intermediate" },
+    { title: "Razorpay SDK", icon: <SiRazorpay className="text-[#02042B]" />, level: "Intermediate" },
+    { title: "Clerk", icon: <SiClerk className="text-[#6C47FF]" />, level: "Intermediate" },
+    { title: "JWT", icon: <SiJsonwebtokens className="text-[#D63AFF]" />, level: "Intermediate" },
+    { title: "tRPC", icon: <SiTrpc className="text-[#2596BE]" />, level: "Intermediate" },
+    { title: "WebRTC", icon: <SiWebrtc className="text-white" />, level: "Intermediate" },
+    { title: "Turborepo", icon: <SiTurborepo className="text-[#EF4444]" />, level: "Intermediate" },
+    { title: "PostgreSQL", icon: <SiPostgresql className="text-[#4169E1]" />, level: "Intermediate" },
+    { title: "SQL", icon: <TbSql className="text-[#00758F]" />, level: "Intermediate" },
     { title: "Express.js", icon: <SiExpress className="text-white" />, level: "Intermediate" },
     { title: "HTML5", icon: <FaHtml5 className="text-[#E34F26]" />, level: "Advanced" },
     { title: "CSS3", icon: <FaCss3 className="text-[#1572B6]" />, level: "Advanced" },

@@ -3,41 +3,58 @@ import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
-    title: "Authentication ToDo App",
+    title: "BizPilot (AI-Powered Agentic OS)",
     description:
-      "A full-stack to-do application featuring secure user authentication, protected routes, and full CRUD functionality. Designed with a modular backend and a clean, responsive interface.",
-    tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
-    github: "https://github.com/droidDev-Ak/frontend-assignment-task.git",
-    live: "https://auth-todo.vercel.app",
-    image: "https://static.vecteezy.com/system/resources/previews/012/863/765/original/user-authentication-pixel-perfect-gradient-linear-icon-identity-verification-personal-confirmation-thin-line-color-symbol-modern-style-pictogram-isolated-outline-drawing-vector.jpg",
-  },
-  {
-    title: "Calculator",
-    description:
-      "A high-performance responsive calculator with integrated swipe gestures, scientific operations, and smooth mobile-first interactions built with vanilla web technologies.",
-    tech: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/droidDev-Ak/Calculator.git",
-    live: "https://calci-pearl.vercel.app/",
-    image: "https://tse3.mm.bing.net/th/id/OIP.UlASLuVgzukLPXz6LZFpXgAAAA?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
-  },
-  {
-    title: "Weather App",
-    description:
-      "Real-time weather data visualization using OpenWeatherMap API. Features location-based search and a dynamic UI that adapts to current atmospheric conditions.",
-    tech: ["HTML", "CSS", "JavaScript", "REST API"],
-    github: "https://github.com/droidDev-Ak/Weather-app.git",
-    live: "https://weather-app-six-fawn-46.vercel.app/",
-    image: "https://cdn-icons-png.flaticon.com/512/4851/4851776.png",
-  },
-  {
-    title: "YouTube Downloader",
-    description:
-      "A backend-focused engine for processing and downloading YouTube media using server-side streams and secure API handling.",
-    tech: ["Node.js", "Express", "Streams"],
-    github: "https://github.com/droidDev-Ak/snapTube.git",
+      "A highly responsive, multi-agent orchestration platform. It features complex REST API integrations (Gemini and Claude) across five distinct UI workflows, utilizing intricate state management to transform unstructured backend data into actionable frontend intelligence.",
+    tech: ["React", "Redux", "WebWorkers", "HTML5 Canvas"],
+    github: "https://github.com/droidDev-Ak/bizPilot.git",
     live: "#",
-    status: "Deploying",
-    image: "https://cdn.icon-icons.com/icons2/1508/PNG/512/allvideodownloader_104443.png",
+    image: "/bizpilot.png",
+  },
+  {
+    title: "BitPipe (YouTube Downloader & Playlist Calculator)",
+    description:
+      "A highly resilient downloading tool engineered to bypass aggressive anti-bot systems using yt-dlp. It optimizes performance by reducing metadata extraction, automatically falling back to authenticated sessions for protected videos, and processing playlists asynchronously via background queues and Server-Sent Events (SSE) for live UI updates.",
+    tech: ["Node.js", "FFmpeg", "Job Queues", "SSE"],
+    github: "https://github.com/akash-zeroDev/BitPipe.git",
+    live: "#",
+    image: "/bitpipe.png",
+  },
+  {
+    title: "Graphite / vedaAi (AI-Assessment Creator)",
+    description:
+      "A decoupled AI platform that utilizes Redis and BullMQ background queues to offload heavy computations, successfully bypassing serverless timeouts for automated grading and lesson summarization. It includes an AWS S3 ingestion pipeline for large PDFs, strict Zod data validation, and a Recharts dashboard for visualizing complex LLM metrics.",
+    tech: ["Next.js", "TypeScript", "Redis", "BullMQ", "AWS S3", "REST API", "Gemini API"],
+    github: "https://github.com/akash-zeroDev/vedaAi",
+    live: "https://graphite-edu.vercel.app/",
+    image: "/graphite.png",
+  },
+  {
+    title: "Real-Time Multiplayer Chess Application",
+    description:
+      "Features a real-time backend to manage asynchronous move synchronization. It integrates Stockfish and OpenAI APIs for intelligent game validation and utilizes secure RESTful APIs with CORS and JWT authentication to manage robust user sessions and dynamic JSON data processing.",
+    tech: ["Node.js", "Express", "Socket.io", "MongoDB", "OpenAI"],
+    github: "#",
+    live: "#",
+    image: "/chess.png",
+  },
+  {
+    title: "MemoryPrint (Snappyy)",
+    description:
+      "A digital Polaroid camera and virtual fridge application. Users can snap or upload photos, apply classic white frames and handwriting fonts, and interactively pin, drag, or rotate them on their screen. It is completely cloud-free and sign-up-free, storing everything locally on the device, with options to download watermarked prints.",
+    tech: ["Local Storage", "Canvas API", "React"],
+    github: "https://github.com/akash-zeroDev/snappyy.git",
+    live: "#",
+    image: "/memoryprint.png",
+  },
+  {
+    title: "Secure Task Architecture (Task Manager)",
+    description:
+      "A secure, full-stack client-server application implementing JWT authentication and protected REST API routes to prevent unauthorized access. It is built for scalability, utilizing persistent NoSQL data management concepts.",
+    tech: ["MongoDB", "Express", "React", "Node.js", "JWT"],
+    github: "https://github.com/akash-zeroDev/task_manager.git",
+    live: "#",
+    image: "/taskmanager.png",
   },
 ];
 
@@ -69,11 +86,11 @@ export default function Projects() {
               className="group relative flex flex-col rounded-lg bg-slate-900/20 border border-slate-800/50 overflow-hidden transition-all duration-500 hover:border-indigo-500/30"
             >
 
-              <div className="relative h-56 overflow-hidden">
+              <div className="relative h-56 overflow-hidden bg-slate-900/50">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-contain p-8 grayscale-[0.8] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                  className="w-full h-full object-cover grayscale-[0.8] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
                 />
                 <div className="absolute inset-0 bg-slate-900/40 group-hover:bg-transparent transition-colors duration-500" />
                 
@@ -91,14 +108,16 @@ export default function Projects() {
                     {project.title}
                   </h3>
                   <div className="flex gap-4 text-slate-500">
-                    <a href={project.github} target="_blank" rel="noreferrer" className="hover:text-white transition-colors" title="View Source">
-                      <FaGithub size={20} />
-                    </a>
-                    {/* {project.live && project.live !== "#" && (
+                    {project.github && project.github !== "#" && (
+                      <a href={project.github} target="_blank" rel="noreferrer" className="hover:text-white transition-colors" title="View Source">
+                        <FaGithub size={20} />
+                      </a>
+                    )}
+                    {project.live && project.live !== "#" && (
                       <a href={project.live} target="_blank" rel="noreferrer" className="hover:text-white transition-colors" title="Live Demo">
                         <FaExternalLinkAlt size={18} />
                       </a>
-                    )} */}
+                    )}
                   </div>
                 </div>
 

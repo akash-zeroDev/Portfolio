@@ -2,7 +2,8 @@ import { useEffect } from "react";
 import { gsap } from "gsap";
 import FloatingKeywords from "./Particle.jsx";
 import SocialSidebar from "../Cards/SocialSidebar.jsx";
-import MyPdf from "../assets/Resume.pdf";
+
+const resumeLink = import.meta.env.VITE_RESUME_URL || "#";
 
 const scrollToSection = (id) => {
   const section = document.getElementById(id);
@@ -66,7 +67,7 @@ function Home() {
               </button>
 
               <a
-                href={MyPdf}
+                href={resumeLink}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-2.5 border border-indigo-500/40 text-indigo-400 font-mono text-xs tracking-widest uppercase rounded-sm hover:bg-indigo-500/10 hover:border-indigo-500 transition-all duration-300 shadow-lg shadow-indigo-500/5"
